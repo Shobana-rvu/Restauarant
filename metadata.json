@@ -1,0 +1,8 @@
+{
+  "name": "Srinivasan's Restaurant - Modern Dining & Reservation System",
+  "description": "A high-end restaurant management system featuring a public-facing storefront and a comprehensive administrative dashboard for menu, reservation, and content management.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
